@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "Guincho API",
+    "_postman_id": "b3e98d8b-0e1f-4a8d-9d8e-170926",
+    "description": "Coleção de testes para a API Guincho",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar solicitacoes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/solicitacoes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "solicitacoes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Criar solicitacao",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"placaVeiculo\": \"ABC1234\",\n  \"nomeCliente\": \"Fulano de Tal\",\n  \"foneCelular\": \"11999998888\",\n  \"endereco\": \"Rua Exemplo, 100\",\n  \"cidade\": \"São Paulo\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/solicitacoes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "solicitacoes"
+          ]
+        }
+      }
+    }
+  ]
+}
